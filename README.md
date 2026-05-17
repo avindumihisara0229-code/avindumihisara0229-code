@@ -10,18 +10,13 @@ My main tech stack is Python, Java, PySpark, and PostgreSQL. My favorite tools a
 
 I've got a bunch of pinned projects, but my favorites are:
 
-ErgoSense: An AI-powered real-time ergonomic and stress monitoring wellness framework.
+- **ErgoSense:** An AI-powered real-time ergonomic and stress monitoring wellness framework.
+- **Brazilian E-Commerce Pipeline:** A distributed ETL pipeline I built to process data and analyze logistics metrics.
+- **TeamMate:** A multi-threaded algorithmic console application built to automate balanced gaming tournament teams.
 
-Brazilian E-Commerce Pipeline: A distributed ETL pipeline I built to process data and analyze logistics metrics.
+**Fun Facts:**
 
-TeamMate: A multi-threaded algorithmic console application built to automate balanced gaming tournament teams.
-
-Fun Facts:
-
-Trading: I love analyzing financial markets—spending my free time diving into Forex, Gold (XAUUSD), and futures contracts.
-
-Gaming: Big fan of competitive gaming and tactical shooters. I'm highly particular about my setup, right down to my mouse polling rate and true stretched resolutions.
-
-Gym: When I'm not coding or looking at charts, you can find me at the gym working on a 3-day-per-week fitness routine.
-
-Hobbies: Building things, tactical shooters, market analysis, and weightlifting.
+- **Trading:** I love analyzing financial markets—spending my free time diving into Forex, Gold (XAUUSD), and futures contracts.
+- **Gaming:** Big fan of competitive gaming and tactical shooters. I'm highly particular about my setup, right down to my mouse polling rate and true stretched resolutions.
+- **Gym:** When I'm not coding or looking at charts, you can find me at the gym working on a 3-day-per-week fitness routine.
+- **Hobbies:** Building things, tactical shooters, market analysis, and weightlifting.
